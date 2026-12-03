@@ -51,6 +51,7 @@ A curated list of awesome grasping libraries and resources.
 
 ## [Other Awesome Lists](#awesome-grasping)
 
+* [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai#readme) ([GitHub](https://github.com/fendouai/awesome-embodied-ai)) - Bilingual guide with original links for grasping datasets, robot hardware and manipulation software.
 * [Awesome Robotics Libraries](https://github.com/jslee02/awesome-robotics-libraries) - This is a list of various libraries and software for robotics. It's also attempting to provide some comparisons for selected libraries and software.
 
 ## [Contributing](#awesome-grasping)
